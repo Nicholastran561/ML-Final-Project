@@ -1,5 +1,15 @@
 # ML-Final-Project
 
+# Usage
+
+```bash
+# Using uv (https://github.com/astral-sh/uv)
+uv venv
+source .venv/bin/activate
+uv pip install pandas scikit-learn matplotlib seaborn
+python main.py
+```
+
 # Dataset
 
 **Source:** [OCSLAB Dataset Release](https://ocslab.hksecurity.net/Datasets/game-bot-detection)
